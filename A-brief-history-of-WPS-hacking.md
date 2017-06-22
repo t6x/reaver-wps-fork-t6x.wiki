@@ -1,0 +1,23 @@
+**A brief history of WPS hacking...**  
+
+![](https://www.wifi-libre.com/img/members/3/wps-logo.jpg)  
+
+ * **August 2006**  
+The _Wifi Alliance_ announces the birth of **WPS**:  
+> AUSTIN, TEXAS – August 16, 2006 – The Wi-Fi Alliance today announced Wi-Fi Protected Setup™ as the name for its upcoming consumer ease-of-use program, formerly code named “Wi-Fi Simple Config.” Slated for launch in Q4 of this year, the program is planned as an optional certification based on a standardized method for security setup in home Wi-Fi networks.  
+[Wi-Fi Alliance® Announces Wi-Fi Protected Setup™ ](http://www.wi-fi.org/news-events/newsroom/wi-fi-alliance-announces-wi-fi-protected-setup)
+ * **December 2006**  
+The specification for **WPS version 1.0** is released ([Wi-Fi Protected Setup Specification](cfile28.uf.tistory.com/attach/16132E3C50FCFFCB3EC74E))   
+Notice that in 2004 WEP is officially declared insecure and WPA2 is launched. The WiFi alliance presented WPS as the perfect solution to make a sweet transition to WPA and did actively promoted it.  
+ * **February 2008**  
+The _WiFi Alliance_ announces proudly that more than 200 devices have integrated the new protocol. See [Wi-Fi Alliance® Certifies 200 Products for Wi-Fi Protected Setup™ Enabling Easy Setup of Consumer Wi-Fi Networks ](https://www.wi-fi.org/news-events/newsroom/wi-fi-alliance-certifies-200-products-for-wi-fi-protected-setup-enabling-easy). We are speaking about manufacturers such as Tp-link, Huawei... The leaders of the market adopted the WPS and this is a real success history until...
+ * **26 December 2011**  
+![](http://pix.toile-libre.org/upload/original/1498161100.png)  
+The PDF document published by **Stefan Viehböck** exposes a major flow in the conception of the WPS PIN mode. The protocol is vulnerable to a brute force attack! The most complex and secure WPA passphrase can be cracked in a few hour thanks to a brute force attack over WPS PIN mode. A "must to read": [Brute forcing Wi-Fi Protected Setup : When poor design meets poor implementation.](https://sviehb.files.wordpress.com/2011/12/viehboeck_wps.pdf) 
+ * **27 December 2011**  
+The vulnerability is officially recognized by the security community: [ Vulnerability Note VU#723755 WiFi Protected Setup (WPS) PIN brute force vulnerability](http://www.kb.cert.org/vuls/id/723755)  
+ * **29 December 2011**  
+**Stefan Viehböck** releases **wpscrack**: the first code ever to performs a WPS PIN brute force attack exploiting the vulnerability. It is a python code that was more conceived as a _Proof Of Concept_ than as a "final tool". It was developed in _Backtrack_ with an ar9170 USB chip and it does not support many devices. The original download link is broken and could be found here: [.braindump – RE and stuff / Wi-Fi Protected Setup PIN brute force vulnerability ](https://sviehb.wordpress.com/2011/12/27/wi-fi-protected-setup-pin-brute-force-vulnerability/)  
+You can find a copy of the original code [here](https://github.com/kcdtv/wpscrack)
+_...to be continued_
+
