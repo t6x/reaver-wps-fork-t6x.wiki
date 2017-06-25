@@ -17,7 +17,7 @@ The PDF document published by **Stefan Viehböck** exposes a major flow in the c
  * **27 December 2011**  
 The vulnerability is officially recognized by the security community: [ Vulnerability Note VU#723755 WiFi Protected Setup (WPS) PIN brute force vulnerability](http://www.kb.cert.org/vuls/id/723755)  
  * **29 December 2011**  
-**Stefan Viehböck** releases **wpscrack**: the first code ever to performs a WPS PIN brute force attack exploiting the vulnerability. It is a python code that was more conceived as a _Proof Of Concept_ than as a "final tool". It was developed in _Backtrack_ with an ar9170 USB chip and it does not support many devices. The original download link is broken and could be found here: [.braindump – RE and stuff / Wi-Fi Protected Setup PIN brute force vulnerability ](https://sviehb.wordpress.com/2011/12/27/wi-fi-protected-setup-pin-brute-force-vulnerability/)  
+**Stefan Viehböck** releases **wpscrack**: A python code that was more conceived as a _Proof Of Concept_ than as a "final tool". It was developed under _Backtrack_ with an ar9170 USB chip and it does not works well with all devices. The original download link is broken and could be found here: [.braindump – RE and stuff / Wi-Fi Protected Setup PIN brute force vulnerability ](https://sviehb.wordpress.com/2011/12/27/wi-fi-protected-setup-pin-brute-force-vulnerability/)  
 You can find a copy of the original code [here](https://github.com/kcdtv/wpscrack)  
 _wpscrack in action_: 
 ![Cracking a 20 digits wpa passphrase in three seconds with wpscrack.py](https://www.wifi-libre.com/img/members/3/wikireaver_wpscrack.jpg)  
