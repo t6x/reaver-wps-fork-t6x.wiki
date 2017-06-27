@@ -6,8 +6,8 @@
 
 It can be used against those Access Points that do not respect the WPS checksum rule on the last digit of the PIN.  
 For example: D-Link used as a default PIN in some devices `22222222`. It is not a legitimate WPS PIN.  
- If you try to use **option -p** to send this PIN with a version prior to **1.6b**, Reaver would automatically correct it and send the "legal" WPS PIN (`2222228` for instance).  
- With r**eaver 1.6b** the user can send the string that he wants, like a non legitimate PIN such as `22222222`. He can even send an "empty" PIN!  
+ If you try to use **option -p** to send this PIN with a version prior to **1.6b**; **reaver** would automatically correct it and send the "legal" WPS PIN (`2222228` for instance).  
+ Since **reaver 1.6b** the user can send the string that he wants, like a non legitimate PIN such as `22222222`. He can even send an "empty" PIN!  
  That sounds crazy?...  
 ... Have a look at this document!: [Obtaining the WiFi password in a few seconds using WPS](https://hg658c.wordpress.com/2015/06/20/obtaining-the-wifi-password-in-a-few-seconds-using-wps/)  
  The author shows how he manages to crack an Huawei router immune to _pixiewps_ and WPS brute force. He does so by sending a blank PIN.  
