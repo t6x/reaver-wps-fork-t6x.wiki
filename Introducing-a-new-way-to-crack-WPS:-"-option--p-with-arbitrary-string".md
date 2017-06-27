@@ -32,4 +32,4 @@ But if I send a blank PIN **I crack the device in 2 seconds**
    
 ![](http://pix.toile-libre.org/upload/original/1498591642.png)  
 
-Thanks to **binarymaster** for proposing and coding - see [#133](https://github.com/t6x/reaver-wps-fork-t6x/pull/133)  - this exiting new feature! 
+Thanks to **binarymaster** for proposing and coding - see [#133](https://github.com/t6x/reaver-wps-fork-t6x/pull/133)  - this exciting new feature! 
