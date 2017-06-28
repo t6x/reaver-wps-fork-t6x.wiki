@@ -24,11 +24,15 @@ wps_device_pin=
  As you can see the variable `wps_device_pin` is declared but is not defined. "Logically" the PIN value is "NULL" (none, an "empty" PIN).  
  This is not a unique case... In this video you will see how we managed to crack a ZTE router immune to known methods by sending a blank string with `-p ""`: [Cracking ZTE ZXHN H218N (jazztel) with new option "arbitrary strings" from Reaver 1.6b](https://www.youtube.com/watch?v=qaEcEX6pCnw)   
 
-The screen shot below shows that sending a PIN does not lead anywhere against this AP.  
+ * The screen shot below shows that sending a PIN for a brute force does not lead anywhere against this AP:  
 
 ![](http://pix.toile-libre.org/upload/original/1498591013.png)  
+ 
+ * Pixie dust attack is pointless too: 
 
-But if I send a blank PIN, I crack the device in 2 seconds!
+![](http://pix.toile-libre.org/upload/original/1498610660.png)
+
+ * But if I send a blank PIN, I crack the device in **2 seconds**!
    
 ![](http://pix.toile-libre.org/upload/original/1498591642.png)  
 
