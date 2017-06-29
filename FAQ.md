@@ -12,10 +12,10 @@ Welcome to the reaver-wps-fork-t6x 1.6b wiki!
 `git checkout -b master`  
 ... You should now have the current master branch.
 
-**My USB with a Ralink Chip doesn't associate and Reaver won't send single PIN... Is there a fix?**  
+**My USB with a Ralink Chip doesn't associate and reaver won't send a single PIN... Is there a fix?**  
 
-There is a known issue with the devices that uses **rt2800usb** drivers (chips RT3070, RT3272, RT3570, RT3572 etc) . 
-There is unfortunately right now no solution. You can try to use *bully*: which works a little better with these chipsets.
+There are known issues with the devices that uses **rt2800usb** drivers (chips RT3070, RT3272, RT3570, RT3572 etc) . 
+There is unfortunately right now no solution. You can try to use *bully* which works a little better with these chipsets.
 
 **What can I do when Reaver reports "*AP rate limitng detected*"?**
 
