@@ -28,7 +28,7 @@ _wpscrack in action_:
 ![Cracking a 20 digits wpa pass-phrase in three seconds with wpscrack.py](https://www.wifi-libre.com/img/members/3/wikireaver_wpscrack.jpg)  
  * **30 December 2011**  
 What seems to be the first video with a WPA crack through WPS brute force breach: [Cracking WPS with Reaver ](https://www.youtube.com/watch?v=qQf7TvHx-NE)  
- * **31 january 2012**  
+ * **30 January 2012**  
 The _WiFi Alliance_ releases a WPS version to mitigate the vulnerability.  
 ![WPS versions](http://pix.toile-libre.org/upload/original/1510051019.jpg)  
 A "permanent" locking state (reboot/reset of the device or reactivate WPS are required) should be effective after a maximum of 10 wrong attempts.  
