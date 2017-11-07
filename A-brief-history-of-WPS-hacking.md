@@ -28,4 +28,25 @@ _wpscrack in action_:
 ![Cracking a 20 digits wpa pass-phrase in three seconds with wpscrack.py](https://www.wifi-libre.com/img/members/3/wikireaver_wpscrack.jpg)  
  * **30 December 2011**  
 What seems to be the first video with a WPA crack through WPS brute force breach: [Cracking WPS with Reaver ](https://www.youtube.com/watch?v=qQf7TvHx-NE)  
+ * **31 january 2012**  
+The _WiFi Alliance_ releases a WPS version to mitigate the vulnerability.  
+![WPS versions](http://pix.toile-libre.org/upload/original/1510051019.jpg)  
+A "permanent" locking state (reboot/reset of the device or reactivate WPS are required) should be effective after a maximum of 10 wrong attempts.  
+>However, if a static PIN is used, the AP must track multiple
+failed attempts to authenticate an external Registrar and then enter a lock-down state
+(This state is signified by setting the attribute AP Setup Locked to TRUE). After at most
+10 failed, consecutive attempts, with no time limitation, from any number of external
+Registrars, the AP shall revert to a locked down state, and the AP shall remain in the
+locked down state indefinitely (i.e., until the user intervenes to unlock AP’s PIN for use
+by external Registrars)..
+In this state, the AP MUST refuse to run the Registration Protocol in initial AP setup
+mode with any external Registrars. This technique protects the AP’s PIN against brute
+force attack by an attacker posing as new external Registrar(s). During the AP Setup
+Locked state, it is still possible to add new Enrollee devices to the WLAN, but it is not
+possible to add new external Registrars using the AP’s PIN.
+The AP may include additional means to enter the locked state., For example, an AP
+may implement an incremental and/or temporary lockout process that extends the
+lockout time between failed PIN attempts. However, even if these additional methods
+are implemented, an AP still must enter an indefinite locked down state as described
+above.
 
