@@ -50,7 +50,7 @@ if you get there, continue with step 4.
 aireplay-ng -1 0 -a 00:11:22:33:44:55 -e "ESSID_OF_AP" -h DE:AD:BE:EF:CA:FE wlan0mon
 ```
 
-Where `00:11:22:33:44:55` needs to be replaced with the mac address of the AP, `ESSID_OF_AP` with the essid (network name) of the network, `DE:AD:BE:EF:CA:FE` with your the mac address of you own network adapter, and `wlan0mon` with your network card interface name.
+Where `00:11:22:33:44:55` needs to be replaced with the mac address of the AP, `ESSID_OF_AP` with the essid (network name) of the network, `DE:AD:BE:EF:CA:FE` with the mac address of your own network adapter, and `wlan0mon` with your network card interface name.
 
 if that doesn't work, you're probably too far away, too much congestion on the channel, or some kind of mac address filter on the AP.
 
@@ -87,5 +87,9 @@ send_packet called from resend_last_packet() send.c:161
 [!] WARNING: Receive timeout occurred
 ```
 
-this tells us that the reaver tries to send EAPOL message but does net receive a reply.
-now look at the packet capture in wireshark. does the AP send anything to your mac address after the EAPOL packets start ? if so, there may be a real issue with reaver. if not, the router may simply have the functionality disabled.
+this tells us that reaver tries to send EAPOL message but does not receive a reply.
+now look at the packet capture in wireshark.
+does the AP send anything to your mac address after the EAPOL packets start ?
+
+if so, there may be a real issue with reaver.
+if not, the router may simply have the functionality disabled.
