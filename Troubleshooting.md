@@ -3,6 +3,10 @@
 If reaver doesn't work as expected, there can be several possible causes.
 Before opening issues in this repo and making yourself look like a fool, first follow this guide to find the issue yourself.
 
+### 0.) Fix your build
+
+after updating your git checkout, **always** run `make clean` first. if you don't, weird things may and will happen.
+
 ### 1.) Make sure your driver does support injection.
 
 Try injection test of the aircrack-ng suite:
